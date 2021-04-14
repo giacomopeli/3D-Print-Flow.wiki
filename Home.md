@@ -9,3 +9,4 @@
 * [Editing Start and End gcode](https://github.com/giacomopeli/batchprinting/wiki/Editing-Start-and-End-gcode)
 * [Selecting file](https://github.com/giacomopeli/batchprinting/wiki/Selecting-file)
 * [Multiplying parts](https://github.com/giacomopeli/batchprinting/wiki/Multiplying-parts)
+* [Pause and commands between printed parts](https://github.com/giacomopeli/batchprinting/wiki/Pause-and-commands-between-printed-parts)
