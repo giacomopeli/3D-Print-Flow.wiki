@@ -1,3 +1,4 @@
-Welcome to the batchprinting wiki!
-
-* [Where to start ](https://github.com/giacomopeli/batchprinting/wiki/Where-to-start)
+# Welcome to the batchprinting wiki!
+***
+## Chapters
+* [What is the batch printing ](https://github.com/giacomopeli/batchprinting/wiki/What-is-the-batch-printing)
